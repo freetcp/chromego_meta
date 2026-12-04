@@ -100,18 +100,6 @@ proxies:
   protocol: udp
   up: 11 Mbps
   down: 55 Mbps
-- name: https://alvin9999.com-f6e8d257
-  type: hysteria
-  server: quick.634570.xyz
-  port: 34568
-  auth-str: alvin9999.com
-  sni: quick.634570.xyz
-  skip-cert-verify: false
-  protocol: udp
-  up: 20 Mbps
-  down: 20 Mbps
-  alpn:
-  - hysteria
 - name: https://alvin9999.com-e1ea5d62
   type: tuic
   server: quick2.634570.xyz
@@ -381,7 +369,6 @@ proxy-groups:
   - https://github.com/Alvin9999-newpac/fanqiang-73f3b45a
   - https://alvin9999.com-c57a3684
   - https://alvin9999.com-b49cd7d6
-  - https://alvin9999.com-f6e8d257
   - https://alvin9999.com-e1ea5d62
   - https://alvin9999.com-b14ec053
   - https://alvin9999.com-2a34cf53
@@ -413,7 +400,6 @@ proxy-groups:
   - https://github.com/Alvin9999-newpac/fanqiang-73f3b45a
   - https://alvin9999.com-c57a3684
   - https://alvin9999.com-b49cd7d6
-  - https://alvin9999.com-f6e8d257
   - https://alvin9999.com-e1ea5d62
   - https://alvin9999.com-b14ec053
   - https://alvin9999.com-2a34cf53
